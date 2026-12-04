@@ -16,6 +16,10 @@
 
 <body>
     <header>
+         <h1> Information that I found interesting!</h1>
+        <p class="site-tagline">
+            A little guide to the wonderful world of cats!!!
+        </p>
         <a class="skip-link" href="#mainInfo">Skip to main content</a>
 
     </header>
@@ -23,15 +27,33 @@
         <h2>Collection of pages</h2>
         <nav>
             <ul>
-                <li><a href="index.html"><span class="fa-solid fa-house" aria-hidden="true"></span>Home</a></li>
-                <li><a href="catsInfo.html"><span class="fa-solid fa-book" aria-hidden="true"></span>Cat Info</a></li>
-                <li><a href="about.html"><span class="fa-solid fa-user" aria-hidden="true"></span>About me</a></li>
-                <li><a href="body-type.html"><span class="fa-solid fa-cat" aria-hidden="true"></span>Differences of body
-                        type</a></li>
-                <li><a href="contact.html"><span class="fa-solid fa-phone" aria-hidden="true"></span>Contact</a></li>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li class="dropdown">
+                    <a href="catsInfo.html">
+                        Cat Info
+                        <span aria-hidden="true">↓</span>
+                    </a>
 
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="catsInfo.html">Cat Information</a>
+                        </li>
 
+                        <li>
+                            <a href="body-type.html">Differences of Body Type</a>
+                        </li>
+                    </ul>
+                </li>
 
+                <li>
+                    <a href="about.html">About Me</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
             </ul>
         </nav>
     </section>
@@ -40,7 +62,7 @@
 
 
         <section id="mainInfo">
-            <h1> Information that I found interesting!</h1>
+           
             <ul>
                 <li>Cats spend about 70% of their lives sleeping (I wish I could too)</li>
                 <li>Each one of their ears has 32 muscles, that enables them to turn 180 degrees!</li>
@@ -69,14 +91,16 @@
 
                 <li><strong>Moderate</strong>
                     <ul>
-                        <li>Maine Coon &mdash; Thick coat requires regular brushing, Friendly "gentle giant" with moderate exercise needs.</li>
+                        <li>Maine Coon &mdash; Thick coat requires regular brushing, Friendly "gentle giant" with
+                            moderate exercise needs.</li>
                     </ul>
 
                 </li>
 
                 <li><strong>Hardest</strong>
                     <ul>
-                        <li>Sphynx &mdash; Frequent bathing to manage skin oils	Hairless, temperature-sensitive, and highly demanding.</li>
+                        <li>Sphynx &mdash; Frequent bathing to manage skin oils Hairless, temperature-sensitive, and
+                            highly demanding.</li>
                     </ul>
 
                 </li>
@@ -86,10 +110,10 @@
 
         <section id="images">
             <h2>An Image + Funny Video</h2>
-          
-                <img src="images/Tabby_cat_with_blue_eyes-3336579.jpg"
-                    alt="A tabby cat with blue eyes starting at the camera">
-               
+
+            <img src="images/Tabby_cat_with_blue_eyes-3336579.jpg"
+                alt="A tabby cat with blue eyes starting at the camera">
+
             <br>
             <iframe width="560" height="315" src="https://www.youtube.com/embed/1x4ka1hzd3w?si=JHGfKEGwe-QKGXI7"
                 title="YouTube video player" frameborder="0"
